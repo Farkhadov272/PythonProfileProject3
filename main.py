@@ -62,7 +62,6 @@ while condition:
             break
         else:
             print('Enter only 1-9 numbers!')
-        print(counter)
 
     user_index = 0
     for i in position_index:
